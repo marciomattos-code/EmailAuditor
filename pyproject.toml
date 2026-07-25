@@ -1,10 +1,5 @@
-[build-system]
-requires=["setuptools>=70","wheel"]
-build-backend="setuptools.build_meta"
-
 [project]
 name="emailauditor"
 version="0.1.0"
-description="Professional email auditing tool."
-requires-python=">=3.12"
-dependencies=["pandas","openpyxl","dnspython","PyYAML","email-validator","rapidfuzz","reportlab","plotly","rich","typer","requests","tqdm","PySide6"]
+requires-python=">=3.11"
+dependencies=["pandas","openpyxl","PySide6","dnspython","email-validator","reportlab"]

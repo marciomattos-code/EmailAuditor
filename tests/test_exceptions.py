@@ -1,0 +1,2 @@
+from emailauditor.application.exceptions import EmailAuditorError
+assert issubclass(EmailAuditorError,Exception)
