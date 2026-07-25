@@ -1,0 +1,3 @@
+general:
+  workers: 32
+  timeout: 5
